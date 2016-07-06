@@ -1,4 +1,4 @@
 Welcome to the Abacus wiki!
 
 Index
-* https://github.com/guzmanweb/abacus/wiki/Flow
+* Flow Tips: https://github.com/guzmanweb/abacus/wiki/Flow-tips
