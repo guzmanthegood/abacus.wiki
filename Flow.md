@@ -32,7 +32,7 @@ if [ x = x${2} ]; then
 fi
 ```
 
-## Hacer un pull request de un issue:
+### Hacer un pull request de un issue:
 ```sh
 $ brew install hub
 $ subl ~/.bash_profile
