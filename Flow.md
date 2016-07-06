@@ -1,4 +1,4 @@
-## Flow
+# Flow
 
 * Creamos un issue
 * Creamos un rama con el numero de issue. Por ejemplo: widget-33 ó admin_reservations-34
@@ -12,7 +12,7 @@ Por ejemplo:
 * git commit -m "adding widget spec"
 * hub pull-request -i 33
 
-## Añadir número de issue automáticamente al hacer un commit:
+### Añadir número de issue automáticamente al hacer un commit:
 ```sh
  $ cd .git/hooks
  $ cp commit-msg.sample commit-msg  
